@@ -45,7 +45,7 @@ Representa el branding académico e institucional de la universidad.
     ```
 
 ### Logotipo de UNPHU
-*   **Ruta en el repositorio:** [unphu-logo.svg](file:///Users/tineoc/Documents/Code/UNPHU-charla/html/presentation/assets/unphu-logo.svg)
+*   **Ruta en el repositorio:** [unphu-logo.svg](../html/presentation/assets/unphu-logo.svg)
 *   **Detalle:** Contiene el escudo tradicional de la universidad en `#1a365d` y `#c9a227` con el texto "UNPHU" y la inscripción "Universidad Nacional Pedro Henríquez Ureña".
 
 ---
@@ -60,6 +60,7 @@ Representa el branding académico e institucional de la universidad.
 ---
 
 ## ⚙️ Reglas de Comportamiento para Agentes (Agent Instructions)
-1.  **Integridad de Marca:** Cuando modifiques o agregues nuevas diapositivas en [presentation.html](file:///Users/tineoc/Documents/Code/UNPHU-charla/html/presentation/presentation.html) o estilos en [styles.css](file:///Users/tineoc/Documents/Code/UNPHU-charla/html/presentation/styles.css), utiliza las variables CSS basadas en las paletas anteriores.
+1.  **Integridad de Marca:** Cuando modifiques o agregues nuevas diapositivas en [presentation.html](../html/presentation/presentation.html) o estilos en [styles.css](../html/presentation/styles.css), utiliza las variables CSS basadas en las paletas anteriores.
 2.  **Combinación de Estilo:** El fondo general debe tender a claro (blanco/gris muy suave) o negro profundo de alto contraste, usando el Azul UNPHU como color primario institucional y el Gradiente Cloud Native SDQ (Blue a Cyan) como acento dinámico de tecnología.
 3.  **Preservación de Comentarios:** No elimines los comentarios explicativos ni las notas de orador (`<aside class="notes">`) de la presentación.
+4.  **Enlaces Relativos:** Los enlaces a archivos del repositorio son relativos al archivo que los contiene. Nunca uses `file://` ni rutas de tu computadora (`/Users/...`, `/home/...`). Antes de terminar, comprueba que cada enlace que tocaste abre un archivo que existe.
